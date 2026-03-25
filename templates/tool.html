@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ tool }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h2>{{ tool.upper() }}</h2>
+</header>
+
+<a href="/" class="back">⬅ Back to Home</a>
+
+<div class="container">
+
+{% if tool == 'pdf-to-word' %}
+<form action="/pdf-to-word" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<button>Convert</button>
+</form>
+{% endif %}
+
+{% if tool == 'pdf-to-excel' %}
+<form action="/pdf-to-excel" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<button>Convert</button>
+</form>
+{% endif %}
+
+{% if tool == 'compress' %}
+<form action="/compress-pdf" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<button>Compress</button>
+</form>
+{% endif %}
+
+{% if tool == 'lock' %}
+<form action="/lock-pdf" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<input type="text" name="password" placeholder="Password">
+<button>Lock</button>
+</form>
+{% endif %}
+
+{% if tool == 'unlock' %}
+<form action="/unlock-pdf" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<input type="text" name="password" placeholder="Password">
+<button>Unlock</button>
+</form>
+{% endif %}
+
+</div>
+
+</body>
+</html>

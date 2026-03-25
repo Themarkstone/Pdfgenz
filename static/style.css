@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(-45deg, #ff6ec4, #6c5ce7, #4facfe, #8e44ad);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+
+    color: white;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* NAV */
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    transform: translateY(-2px) scale(1.05);
+    background: linear-gradient(45deg, #4facfe, #6c5ce7);
+}
+
+/* 🔥 GRID (BIGGER BOXES) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* 🔥 bigger */
+    gap: 35px;
+    padding: 60px;
+}
+
+/* 🔥 BIG PREMIUM CARDS */
+.grid a {
+    padding: 55px; /* 🔥 bigger box */
+    text-align: center;
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 19px; /* 🔥 bigger text */
+
+    transition: all 0.3s ease;
+}
+
+/* 🔥 HOVER EFFECT */
+.grid a:hover {
+    transform: translateY(-15px) scale(1.05);
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+}
+
+/* CONTAINER */
+.container {
+    text-align: center;
+    padding: 50px;
+}
+
+/* INPUT + BUTTON */
+input {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+
+    background: rgba(255,255,255,0.1);
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+
+    background: linear-gradient(45deg, #4facfe, #6c5ce7);
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* BACK BUTTON */
+.back {
+    margin: 20px;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+}
+
+.back:hover {
+    opacity: 1;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 12px;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+    background: rgba(0,0,0,0.2);
+
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
